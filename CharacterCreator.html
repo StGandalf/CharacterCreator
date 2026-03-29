@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="cssform.css">
+    <title>title</title>
+</head>
+<body>
+    <header>
+        <h1>Character Creator</h1>
+    </header>
+    <main>
+        <form id="form1" action="" method="post">
+        <fieldset  id="core">
+                <legend>Core Identity</legend>
+            <div>
+                <label for="name">Name:</label>
+                <input id="name" type="text">
+            </div>
+            <div>
+                <label for="alias">Alias:</label>
+                <input id="alias" type="text">
+            </div>
+            <div>
+                <label for="secret">Secret Identity:</label>
+                <input id="sercet" type="text" placeholder="e. g., Mild-mannered reporter">
+            </div>
+            <div>
+                <label for="home">Hometown:</label>
+                <input id="home" type="text">
+            </div>
+            <div>
+                <label for="World/Origin">World/Origin</label>
+                <select name="World/Origin" id="origin">
+                    <option value="" disabled selected>--Select Origin--</option>
+                    <option value="Earth">Earth</option>
+                    <option value="Isekai">Fantasy Realm / Isekai</option>
+                    <option value="Cyberpunk">Sci-Fi / Cyberpunk</option>
+                    <option value="Ancient">Ancient/Hidden Clan</option>
+                    <option value="Lab">Experimental</option>
+                </select>
+            </div>
+            <fieldset>
+                <legend for="Archetype" id="Arch">Archetype</legend>
+                <div id="type">
+                    <input type="radio" value="SH" id="SH" name="archetype">
+                    <label for="SH">Shonen Hero</label>
+                    <input type="radio" value="Ri" id="Ri" name="archetype">
+                    <label for="Ri">Rival</label>
+                    <input type="radio" value="Se" id="Se" name="archetype">
+                    <label for="Se">Sensei</label>
+                    <input type="radio" value="AN" id="AN" name="archetype">
+                    <label for="AN">Anti-Hero</label>
+                    <input type="radio" value="Sk" id="Sk" name="archetype">
+                    <label for="Sk">Sidekick</label>
+                </div>
+            </fieldset>
+        </fieldset>
+            <fieldset id="stats">
+                <legend>Stats & Abilities</legend>
+                <div> 
+                    <label for="Power Level">Power Level:</label>
+                    
+                    <select name="" id="power">
+                        <option value="G-Rank">G-Rank</option>
+                        <option value="F-Rank">F-Rank</option>
+                        <option value="E-Rank">E-Rank</option>
+                        <option value="D-Rank">D-Rank</option>
+                        <option value="C-Rank">C-Rank</option>
+                        <option value="B-Rank">B-Rank</option>
+                        <option value="A-Rank">A-Rank</option>
+                        <option value="S-Rank">S-Rank</option>
+                        <option value="SS-Rank">SS-Rank</option>
+                        <option value="SSS-Rank">SSS-Rank</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="Age">Age</label>
+                    <input type="number" placeholder="17">
+                </div> 
+                <div>
+                    <label for="Date">Date of Awakening:</label>
+                    <input type="date">
+                </div>
+                <fieldset id="outAbilities">
+                    <legend for="Abilities">Abilities</legend>
+                <div id="abilities">
+                    <input type="checkbox" value="SSp" id="SSp" name="ability">
+                    <label for="SSp">Super Speed</label>
+
+                    <input type="checkbox" value="SSh" id="SSh" name="ability">
+                    <label for="SSh">Shape-shifting</label>
+
+                    <input type="checkbox" value="Reg" id="Reg" name="ability">
+                    <label for="Reg">Regeneration</label>
+
+                    <input type="checkbox" value="Int" id="Int" name="ability">
+                    <label for="Int">Intangibility</label>
+
+                    <input type="checkbox" value="WSu" id="WSu" name="ability">
+                    <label for="WSu">Weapon Summoning</label>
+
+                    <input type="checkbox" value="Pyr" id="Pyr" name="ability">
+                    <label for="Pyr">Pyrokinesis</label>
+
+                    <input type="checkbox" value="Cry" id="Cry" name="ability">
+                    <label for="Cry">Cryokinesis</label>
+
+                    <input type="checkbox" value="Ele" id="Ele" name="ability">
+                    <label for="Ele">Electro-manipulation</label>
+
+                    <input type="checkbox" value="Gra" id="Gra" name="ability">
+                    <label for="Gra">Gravity Control</label>
+
+                    <input type="checkbox" value="Sha" id="Sha" name="ability">
+                    <label for="Sha">Shadow Manipulation</label>
+
+                    <input type="checkbox" value="Tlk" id="Tlk" name="ability">
+                    <label for="Tlk">Telekinesis</label>
+
+                    <input type="checkbox" value="MCo" id="MCo" name="ability">
+                    <label for="MCo">Mind Control</label>
+
+                    <input type="checkbox" value="Pre" id="Pre" name="ability">
+                    <label for="Pre">Precognition</label>
+
+                    <input type="checkbox" value="Ill" id="Ill" name="ability">
+                    <label for="Ill">Illusion Creation</label>
+
+                    <input type="checkbox" value="EAb" id="EAb" name="ability">
+                    <label for="EAb">Energy Absorption</label>
+
+                    <input type="checkbox" value="Por" id="Por" name="ability">
+                    <label for="Por">Portal Creation</label>
+
+                    <input type="checkbox" value="Clo" id="Clo" name="ability">
+                    <label for="Clo">Cloning</label>
+
+                    <input type="checkbox" value="Tec" id="Tec" name="ability">
+                    <label for="Tec">Technopathy</label>
+
+                    <input type="checkbox" value="FGF" id="FGF" name="ability">
+                    <label for="FGF">Force Field Generation</label>
+
+                    <input type="checkbox" value="LDr" id="LDr" name="ability">
+                    <label for="LDr">Life Drain</label>
+
+                    <input type="checkbox" id="Nec" name="ability" value="Nec">
+                    <label for="Nec">Necromancy</label>
+
+                    <input type="checkbox" id="Bld" name="ability" value="Bld">
+                    <label for="Bld">Blood Manipulation</label>
+
+                    <input type="checkbox" id="Arc" name="ability" value="Arc"
+                    ><label for="Arc">Arcane Sigils</label>
+
+                    <input type="checkbox" id="Hol" name="ability" value="Hol">
+                    <label for="Hol">Holy Light</label>
+
+                    <input type="checkbox" id="Cur" name="ability" value="Cur">
+                    <label for="Cur">Curse Casting</label>
+
+                    <input type="checkbox" id="Nan" name="ability" value="Nan">
+                    <label for="Nan">Nanite Swarm</label>
+
+                    <input type="checkbox" id="Cyb" name="ability" value="Cyb">
+                    <label for="Cyb">Cyber-Invisibility</label>
+
+                    <input type="checkbox" id="Son" name="ability" value="Son">
+                    <label for="Son">Sonic Shriek</label>
+
+                    <input type="checkbox" id="Mag" name="ability" value="Mag">
+                    <label for="Mag">Magnetic Pull</label>
+
+                    <input type="checkbox" id="HolD" name="ability" value="HolD">
+                    <label for="HolD">Holographic Decoys</label>
+
+                    <input type="checkbox" id="Bes" name="ability" value="Bes">
+                    <label for="Bes">Bestial Instinct</label>
+
+                    <input type="checkbox" id="Pla" name="ability" value="Pla">
+                    <label for="Pla">Plant Growth</label>
+
+                    <input type="checkbox" id="Wea" name="ability" value="Wea">
+                    <label for="Wea">Weather Control</label>
+
+                    <input type="checkbox" id="Ani" name="ability" value="Ani">
+                    <label for="Ani">Animal Mimicry</label>
+
+                    <input type="checkbox" id="Ven" name="ability" value="Ven">
+                    <label for="Ven">Venomous Touch</label>
+
+                    <input type="checkbox" id="Den" name="ability" value="Den">
+                    <label for="Den">Density Shift</label>
+
+                    <input type="checkbox" id="ReG" name="ability" value="ReG">
+                    <label for="ReG">Reality Glitch</label>
+
+                    <input type="checkbox" id="TiD" name="ability" value="TiD">
+                    <label for="TiD">Time Dilation</label>
+
+                    <input type="checkbox" id="Mat" name="ability" value="Mat">
+                    <label for="Mat">Matter Transmutation</label>
+
+                    <input type="checkbox" id="Luc" name="ability" value="Luc">
+                    <label for="Luc">Luck Manipulation</label>
+                </div>
+                </fieldset>
+            </fieldset>
+            <fieldset id="details">
+                <legend>Other Details</legend>
+                <div>
+                    <label for="">Upload Portrait:</label>
+                    <input type="file" id="file">
+                </div>
+                <div>
+                    <label for="url">Reference Image URL:</label>
+                    <input type="url" placeholder="https://example.com/image.png">
+                </div>
+                <div>
+                    <label for="">Creator's Email:</label>
+                    <input type="email" id="email">
+                </div>
+                <div>
+                    <label for="story">Backstory & Nindo:</label>
+                    <input type="text" id="story" placeholder="My nindo is...">
+                </div> 
+            </fieldset>
+            <button>Finalize Character</button>
+        </form>
+        
+    </main>
+</body>
+</html>

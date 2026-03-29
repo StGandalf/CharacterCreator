@@ -1,0 +1,136 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    margin: 0;
+    flex-direction: column;
+}
+
+main {
+    background: white;
+    width: 100%;
+    max-width: 1000px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+}
+
+#core, #stats, #details {
+    border: 1px solid #e0e6ed;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 6px;
+}
+
+div > label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+input[type="text"], 
+input[type="number"], 
+input[type="url"], 
+input[type="email"], 
+input[type="date"], 
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#abilities {
+    display: grid;
+    grid-template-columns: minmax(20px,50px) 1fr minmax(20px,50px) 1fr;
+    gap: 5px;
+    padding-bottom: 15px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    max-width: 100%;
+    max-height: 250px;
+    overflow-y: auto;
+}
+#abilities label {
+    font-weight: normal;
+    margin-bottom: 0;
+    margin-left: 5px;
+    cursor: pointer;
+}
+#outAbilites{
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+input[type="checbox"] {
+    margin-left: 10px;
+}
+
+button {
+    background-color: none;
+    color: gray;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #2980b9;
+    color: white;
+}
+#story {
+    height: 160px;
+}
+fieldset {
+    border: 1px solid #d1d9e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+legend {
+    color: #1a73e8;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 0 10px;
+}
+#Arch, #Abilities{
+    color: rgb(90, 89, 89);
+    font-weight: 600;
+    font-size: medium;
+}
+#type{
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+}
+#type label{
+    font-weight: 500;
+    margin-top: 2px;
+    margin-left: -5px;
+}
+#type input{
+    margin-top: 0px;
+    margin-left: 10px;
+}
+#file{
+    padding: 5px 0px 10px 0px;
+}
